@@ -1,7 +1,7 @@
 <p align="center">
-  <img src='https://user-images.githubusercontent.com/34843515/216865721-d7bddb15-5bac-4fd3-a8ab-7660f310f4f9.jpg' width='250px' alt="Chicago Neighborhood Soccer"/>                                                                                                                             
+  <img src='https://user-images.githubusercontent.com/34843515/220973089-d44380ed-8346-40ba-a7b8-277725cb35b5.png' width='1000px' alt="Chicago Neighborhood Soccer"/>                                                                                                                             
 </p>
-<h1 align="center"> Chicago Neighborhood Soccer </h1>
+
 
 [<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white">](https://www.instagram.com/nbhdsoccer/?hl=en) [<img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white">](https://www.youtube.com/@chicagoneighborhoodsoccer4644) [<img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white">](https://discord.com/invite/rhfCzz3Gfj) [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/S6S1IIQEH) [<img src="https://img.shields.io/badge/RSVP%20to%20Play-MEETUP-blue" width=170px>](https://www.meetup.com/nbhdsoccer) 
 
